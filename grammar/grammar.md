@@ -1,27 +1,27 @@
-# Grammar Notes
+# Грамматические заметки
 
-## Verb to be — present simple
+## Глагол to be — настоящее время
 
-Forms:
-- `I am`
-- `He / She / It is`
-- `You / We / They are`
+Формы:
+- `I am` — я.
+- `He / She / It is` — он / она / оно.
+- `You / We / They are` — ты / вы / мы / они.
 
-Examples:
-- `I'm interested in programming.`
-- `My friend is interested in music.`
-- `They are interested in technology.`
+Примеры:
+- `I'm interested in programming.` — Я интересуюсь программированием.
+- `My friend is interested in music.` — Мой друг интересуется музыкой.
+- `They are interested in technology.` — Они интересуются технологиями.
 
-### Observed evidence — 2026-12-25
+### Что встретилось на занятии 25.12.2026
 
-- Initial learner sentence: `I be interested in programming.`
-- Corrected form: `I'm interested in programming.`
-- Later learner sentence: `My friend is interested in music.` — correct after the explanation.
+- Первоначальная фраза ученика: `I be interested in programming.`
+- Исправленный вариант: `I'm interested in programming.`
+- Позже ученик сказал: `My friend is interested in music.` — правильно, после объяснения.
 
-### Current assessment
+### Текущая оценка
 
-The learner understands the correction in context, but independent use of the correct `am/is/are` form has not yet been confirmed after a delay.
+Ученик понял исправление и смог применить форму `is` в предложении про друга. Но самостоятельное использование `am/is/are` после перерыва ещё не проверено.
 
-### Next checks
+### Что проверить дальше
 
-Use short spoken prompts with different subjects (I, my friend, they) and familiar interests. Ask one at a time. Do not require written answers.
+Давать короткие устные задания с разными подлежащими: I, my friend, they. Использовать знакомые темы интересов. Задавать по одному вопросу. Письменные ответы не требовать.

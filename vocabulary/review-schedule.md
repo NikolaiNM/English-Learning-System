@@ -1,28 +1,28 @@
-# Review Schedule
+# Расписание повторений
 
-## Default interval pattern
+## Базовая схема интервалов
 
-Use this as a starting point, not a rigid algorithm:
+Использовать как отправную точку, а не как жёсткий алгоритм:
 
-- Day 0 — initial learning
-- Day 1 — first retrieval
-- Day 3 — second retrieval
-- Day 7 — next check
-- Day 14 — longer-delay check
-- Day 30 — consolidation check
+- День 0 — первое знакомство.
+- День 1 — первое воспроизведение по памяти.
+- День 3 — вторая проверка.
+- День 7 — следующая проверка.
+- День 14 — проверка после более длинного перерыва.
+- День 30 — проверка закрепления.
 
-Adjust after every actual answer:
-- Forgotten / incorrect: return within 1 day.
-- Correct only after a hint or correction: return in 1–3 days.
-- Independent correct recall: extend gradually.
-- Do not mark long-term retention from an immediate answer.
+Менять интервал по фактическому результату:
+- Не вспомнил или ответил неправильно — вернуться к выражению в течение одного дня.
+- Ответил только с подсказкой или после исправления — повторить через 1–3 дня.
+- Самостоятельно вспомнил правильно — постепенно увеличивать интервал.
+- Не считать немедленный ответ доказательством долговременного запоминания.
 
-## Initial queue — created 2026-12-25
+## Первая очередь — создана 25.12.2026
 
-| Expression | Status | Next review | Reason |
+| Выражение | Статус | Следующее повторение | Причина |
 |---|---|---|---|
-| depend on | Developing | 2026-12-26 | Correct immediate independent recall; delayed check pending |
-| be interested in | Developing | 2026-12-26 | Correct after explanation/cue; independent delayed check pending |
-| make a decision | New | Next suitable lesson, preferably 2026-12-26 | Introduced but not tested |
+| depend on | Формируется | 26.12.2026 | Самостоятельный правильный ответ сразу после изучения; отсроченная проверка ещё впереди |
+| be interested in | Формируется | 26.12.2026 | Правильный ответ после объяснения и подсказки; нужна самостоятельная проверка |
+| make a decision | Новое | Следующее подходящее занятие, желательно 26.12.2026 | Выражение представлено, но не проверено |
 
-Update this table after each lesson. If an item is not reviewed, keep its due status; do not silently postpone it.
+Обновлять таблицу после каждого занятия. Если выражение не повторили, не переносить его незаметно на более позднюю дату.

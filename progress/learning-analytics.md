@@ -1,32 +1,32 @@
-# Learning Analytics
+# Аналитика обучения
 
-## Baseline — 2026-12-25
+## Начальная точка — 25.12.2026
 
-This is a very small initial sample, not a reliable measure of overall English proficiency. No CEFR level is assigned.
+Это очень небольшая первая выборка, она не позволяет надёжно оценить общий уровень английского. Уровень CEFR пока не указываем.
 
-### Vocabulary snapshot
+### Состояние словаря
 
-- Expressions introduced: 3
-- Expressions tested in a learner-produced sentence: 2
-- Correct independent immediate retrieval: 1 (`depend on`)
-- Correct after explanation/cue: 1 (`be interested in`)
-- Introduced but not tested: 1 (`make a decision`)
-- Delayed retention checks completed: 0
+- Представлено выражений: 3.
+- Проверено выражений в ответах ученика: 2.
+- Правильно воспроизведено самостоятельно сразу после изучения: 1 (`depend on`).
+- Правильно использовано после объяснения или подсказки: 1 (`be interested in`).
+- Представлено, но не проверено: 1 (`make a decision`).
+- Проверок запоминания после перерыва: 0.
 
-### Initial observations
+### Первые наблюдения
 
-- Active vocabulary retrieval is a key training priority.
-- `depend on` was retrieved correctly in an immediate spoken prompt.
-- The learner initially omitted the correct form of `to be` in `I be interested...`; after explanation, used `is` correctly with “my friend”.
-- More delayed retrieval evidence is needed before judging retention.
+- Важный приоритет — активное воспроизведение слов и выражений.
+- Выражение `depend on` было правильно использовано в устном задании сразу после изучения.
+- В конструкции `I be interested...` ученик сначала не использовал правильную форму глагола `to be`; после объяснения правильно употребил `is` в предложении про друга.
+- Для оценки запоминания нужны проверки через некоторое время.
 
-### Tracking principles
+### Что отслеживать дальше
 
-Track evidence over time rather than raw word counts alone:
-- independent vs cued retrieval;
-- correctness and naturalness;
-- delayed retention;
-- ability to use an expression in a new context;
-- recurring grammar errors.
+Оценивать не только количество изученных выражений, но и:
+- самостоятельный ответ или ответ с подсказкой;
+- правильность и естественность фразы;
+- сохранение знаний после перерыва;
+- способность использовать выражение в новом контексте;
+- повторяющиеся грамматические ошибки.
 
-Do not infer a CEFR level or broad proficiency trend from a few answers. Update this file only when new evidence changes the picture.
+Не делать вывод об уровне CEFR или общем прогрессе по нескольким ответам. Обновлять аналитику только при появлении новых фактических данных.

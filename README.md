@@ -1,36 +1,36 @@
-# English Learning System
+# Система изучения английского
 
-A structured, long-term system for improving practical English, with a focus on active vocabulary, spoken recall, grammar in context, and spaced repetition.
+Этот репозиторий — рабочая база для последовательного изучения английского языка. Главный акцент: активный словарный запас, разговорная практика, грамматика в контексте и интервальное повторение.
 
-## Learning principles
+## Основные принципы
 
-- Prioritize active recall over passive rereading.
-- Learn useful expressions and collocations, not isolated translations only.
-- Separate recognition from independent production.
-- Review material at increasing intervals and adjust them based on actual answers.
-- Keep vocabulary and grammar progress separate.
-- Prefer short, consistent sessions over overloaded lessons.
-- Explanations are in Russian; examples and practice use simple, natural English.
-- Spoken answers are welcome. Do not require writing or spelling exercises unless Nikolay asks for them.
+- Учиться не только узнавать выражения, но и самостоятельно вспоминать их.
+- Запоминать полезные выражения и устойчивые сочетания, а не только отдельные слова с переводом.
+- Различать узнавание, воспроизведение с подсказкой и самостоятельное использование.
+- Повторять материал через увеличивающиеся промежутки времени.
+- Вести словарь и грамматические темы отдельно.
+- Предпочитать регулярные короткие занятия перегруженным урокам.
+- Объяснения и инструкции — на русском; английский используем для примеров и практики.
+- Сейчас основной формат — устная практика. Не добавлять упражнения на письмо и правописание без отдельного согласования.
 
-## Repository structure
+## Структура репозитория
 
-- `instructions/learning-guide.md` — rules for conducting lessons.
-- `vocabulary/vocabulary.md` — expressions, examples, status, and evidence.
-- `vocabulary/review-schedule.md` — spaced-repetition queue.
-- `grammar/grammar.md` — grammar topics and observed errors.
-- `progress/progress.md` — dated lesson log.
-- `progress/learning-analytics.md` — measured progress and baseline.
+- `instructions/learning-guide.md` — правила проведения занятий.
+- `vocabulary/vocabulary.md` — выражения, примеры и результаты проверок.
+- `vocabulary/review-schedule.md` — расписание повторений.
+- `grammar/grammar.md` — грамматические темы и замеченные ошибки.
+- `progress/progress.md` — история занятий.
+- `progress/learning-analytics.md` — оценка прогресса на основе фактических результатов.
 
-## Current starting point
+## Текущая отправная точка
 
-The initial trial lesson took place on 2026-12-25. Three expressions were introduced:
-- `depend on` — independently recalled correctly in an immediate spoken prompt.
-- `be interested in` — used correctly after a correction and explanation; independent delayed recall is not yet confirmed.
-- `make a decision` — introduced but not tested.
+Первое пробное занятие прошло 25 декабря 2026 года. Были введены три выражения:
+- `depend on` — зависеть от.
+- `be interested in` — интересоваться.
+- `make a decision` — принять решение.
 
-See the progress and vocabulary files for details. Do not treat this initial sample as a reliable estimate of overall English proficiency.
+Подробности и результаты проверок записаны в соответствующих файлах. По такому небольшому примеру нельзя достоверно определить общий уровень английского.
 
-## Continuing in a new chat
+## Как продолжать в новом чате
 
-Read the learning guide, vocabulary list, review schedule, grammar notes, and latest progress/analytics before starting. Continue from the review queue rather than restarting or introducing unnecessary new material.
+Перед занятием прочитать инструкцию, словарь, расписание повторений, грамматические заметки, историю занятий и аналитику. Продолжать с актуальной очереди повторения, не начиная обучение заново и не заставляя ученика повторять уже зафиксированную информацию.
